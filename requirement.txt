@@ -1,0 +1,20 @@
+# Core
+numpy
+pandas
+scikit-learn
+
+# Transformers / models
+torch
+transformers[torch]
+datasets
+huggingface_hub
+
+# Statistics
+statsmodels
+
+# LLM APIs (for llms.ipynb)
+openai
+google-generativeai
+
+# Visualization
+matplotlib
