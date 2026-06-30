@@ -6,7 +6,7 @@ baseline, transformer, and large language model experiments for Sinhala Word Sen
 Disambiguation (WSD), formulated as a binary sentence-pair classification task.
 
 The dataset used by this code is available in the companion repository:
-**[sinhala-wsd-dataset](LINK-TO-DATASET-REPO)**.
+**[sinhala-wsd-dataset](https://github.com/Binuka-Rajapaksha/WSD-Sinhala-Dataset)**.
 
 ## Repository structure
 
